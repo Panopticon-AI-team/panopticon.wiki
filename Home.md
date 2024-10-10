@@ -1,8 +1,12 @@
-Welcome to the panopticon wiki!
+Welcome to the Panopticon AI Wiki!
 
 
 [relative link](./new-page-1)
 
-## Section 1
+## How to Use BLADE
 
-## Section 2
+## Action Space
+
+## State Space
+
+## Compatibility with OpenAI
