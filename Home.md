@@ -1,7 +1,7 @@
 Welcome to the panopticon wiki!
 
 
-[Section 1]part 1
+[new-page-1](relative link)
 
 ## Section 1
 
