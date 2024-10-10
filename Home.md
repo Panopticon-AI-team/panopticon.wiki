@@ -1,7 +1,7 @@
 Welcome to the panopticon wiki!
 
 
-[new-page-1](relative link)
+[new-page-1](./relative link)
 
 ## Section 1
 
